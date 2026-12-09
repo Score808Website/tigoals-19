@@ -316,7 +316,7 @@ img[src^="https://um.simpli.fi/"],img[src^="https://i.liadm.com/"]{display:none}
 .player-disclaimer{--accent:#38bdf8;--accent-soft:rgba(56,189,248,.12);position:relative;display:flex;align-items:center;width:100%;max-width:900px;margin:14px auto 0;padding:13px 15px;box-sizing:border-box;overflow:hidden;background:linear-gradient(110deg,rgb(15 23 42 / .96),rgb(15 23 42 / .82));border:1px solid rgb(148 163 184 / .12);border-radius:14px;box-shadow:0 12px 35px rgb(0 0 0 / .22),inset 0 1px 0 rgb(255 255 255 / .035);color:#94a3b8;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);isolation:isolate}.player-disclaimer::before{content:"";position:absolute;left:-80px;top:-80px;width:180px;height:180px;background:radial-gradient(circle,rgb(56 189 248 / .10),transparent 70%);pointer-events:none}.player-disclaimer::after{content:"";position:absolute;left:0;top:12px;bottom:12px;width:2px;border-radius:999px;background:linear-gradient(180deg,transparent,var(--accent),transparent);box-shadow:0 0 12px rgb(56 189 248 / .5);pointer-events:none}.disclaimer-icon{position:relative;z-index:2;flex:0 0 38px;width:38px;height:38px;display:flex;align-items:center;justify-content:center;margin-right:13px;border-radius:11px;background:linear-gradient(145deg,rgb(56 189 248 / .13),rgb(56 189 248 / .04));border:1px solid rgb(56 189 248 / .18);color:var(--accent);box-shadow:inset 0 1px 0 rgb(255 255 255 / .04),0 5px 18px rgb(0 0 0 / .15)}.disclaimer-icon svg{width:20px;height:20px}.disclaimer-body{position:relative;z-index:2;min-width:0;flex:1}.disclaimer-head{display:flex;align-items:center;gap:9px;margin-bottom:3px}.disclaimer-head strong{color:#e2e8f0;font-size:10px;font-weight:800;letter-spacing:1px;line-height:1}.source-status{display:inline-flex;align-items:center;gap:5px;padding:4px 7px;border-radius:999px;background:rgb(34 197 94 / .07);border:1px solid rgb(34 197 94 / .14);color:#86efac;font-size:8px;font-weight:800;letter-spacing:.7px;line-height:1}.source-status i{display:block;width:5px;height:5px;border-radius:50%;background:#22c55e;box-shadow:0 0 7px rgb(34 197 94 / .8);animation:sourcePulse 1.8s infinite}@keyframes sourcePulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.75)}}.disclaimer-body p{margin:0;color:#ffffff;font-size:11px;font-weight:500;line-height:1.55}.player-disclaimer:hover{border-color:rgb(56 189 248 / .22);transform:translateY(-1px);box-shadow:0 16px 40px rgb(0 0 0 / .28),0 0 25px rgb(56 189 248 / .035),inset 0 1px 0 rgb(255 255 255 / .045);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}@media (max-width:600px){.player-disclaimer{margin-top:11px;padding:11px 12px;border-radius:12px}.disclaimer-icon{flex-basis:34px;width:34px;height:34px;margin-right:10px;border-radius:9px}.disclaimer-icon svg{width:17px;height:17px}.disclaimer-head{gap:6px}.disclaimer-head strong{font-size:8.5px;letter-spacing:.8px}.source-status{padding:3px 6px;font-size:7px}.disclaimer-body p{font-size:10px;line-height:1.5}}@media (max-width:380px){.player-disclaimer{padding:10px}.disclaimer-icon{flex-basis:31px;width:31px;height:31px;margin-right:8px}.disclaimer-head strong{font-size:8px}.disclaimer-body p{font-size:9.5px}}
 
 </style>
-<script>
+<!--<script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {
     navigator.serviceWorker.register('/sw.js')
@@ -328,7 +328,7 @@ if ('serviceWorker' in navigator) {
       });
   });
 }
-</script>
+</script>-->
 
 <script type="application/ld+json">
 {
@@ -529,7 +529,7 @@ if ('serviceWorker' in navigator) {
   <!-- Konten Semua -->
 </div>
 <div class='tab-content' id='live'>
-  <!-- Konten Live --> <iframe loading="lazy" id='score808frame2' title='score808' scrolling='no' src='https://official.tigoals.my.id/p/highlights-score808.html' style='width: 100%; border: none;'></iframe>
+  <!-- Konten Live --> <iframe loading="lazy" id='score808frame2' title='score808' scrolling='no' src='https://cdn.candil.eu.org/p/cuplikan.html' style='width: 100%; border: none;'></iframe>
  <!-- <div class='search'> <input id='searchInput' placeholder='Cari tim, liga, atau tanggal...' type='text'/></div>
 <div id="jadwal-pertandingan"></div>-->
 </div>
@@ -572,7 +572,7 @@ window.addEventListener("message", function(e) {
     }
   });
   window.addEventListener("message", function(e) {
-    if (e.origin !== "https://official.tigoals.my.id") return;
+    if (e.origin !== "https://cdn.candil.eu.org") return;
     const iframe = document.getElementById("score808frame2");
     if (e.data && e.data.height) {
       iframe.style.height = e.data.height + "px";
